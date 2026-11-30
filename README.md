@@ -70,6 +70,3 @@ You play as **Nova**, a nimble sky-courier on the floating islands of Breezeveil
 | **Pause / Return** | `Escape` | — |
 | **Toggle Fullscreen** | `F11` | `Alt` + `Enter` |
 | **Reload / Quick-Restart**| `F5` | — |
-
-**Game Executable Path:**  
-[StarfallSprint.exe](file:///C:/Users/explo/.gemini/antigravity/scratch/starfall-sprint/native_exe/StarfallSprint.exe)
